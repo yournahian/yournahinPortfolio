@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-display), "Host Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-sans), "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg-black: #040404;
+  --bg-deep: #0e0e0e;
+  --bg-surface: #131313;
+  --bg-card: #171717;
+  --border-hairline: #2f2f2f;
+  --text-white: #ffffff;
+  --text-light: #f2f2f2;
+  --text-silver: #d9d9d9;
+  --text-muted: #a8a8a8;
+  --text-dim: #838383;
+  --accent-red: #f90313;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-black);
+  color: var(--text-white);
+}
+
+body {
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #f90313;
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #040404;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2f2f2f;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #525252;
+}
+
+/* Clipzo REC indicator blink */
+@keyframes rec-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+.animate-rec-blink {
+  animation: rec-blink 1.4s ease-in-out infinite;
+}
+
+/* Clipzo signature split-roll hover text */
+.roll-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.roll-text {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  line-height: 1.2;
+}
+
+.roll-text > span {
+  display: inline-block;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.roll-text > span:last-child {
+  position: absolute;
+  left: 0;
+  top: 100%;
+}
+
+.roll-btn:hover .roll-text > span:first-child {
+  transform: translateY(-100%);
+}
+
+.roll-btn:hover .roll-text > span:last-child {
+  transform: translateY(-100%);
+}
