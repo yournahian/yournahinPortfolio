@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Navbar } from "./Navbar";
 import { HeroShowreel } from "./HeroShowreel";
+import { IntroStackSection } from "./IntroStackSection";
 import { AboutCaptureSection } from "./AboutCaptureSection";
 import { VideoShowcase } from "./VideoShowcase";
 import { ScopeAndStorySection } from "./ScopeAndStorySection";
@@ -23,6 +24,7 @@ export function PortfolioClient({ works }: PortfolioClientProps) {
       <Navbar />
       <main>
         <HeroShowreel onOpenLightbox={setActiveWork} />
+        <IntroStackSection />
         <AboutCaptureSection onOpenLightbox={setActiveWork} />
         <VideoShowcase works={works} onOpenLightbox={setActiveWork} />
         <ScopeAndStorySection onOpenLightbox={setActiveWork} />
