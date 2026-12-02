@@ -31,8 +31,7 @@ export function PhilosophyAndCta() {
               </h2>
             </div>
             <p className="max-w-sm text-sm text-[#a8a8a8]">
-              Three principles behind every cut, transition, and sound layer we
-              deliver.
+              Three principles behind every prompt, cut, and sound layer I craft.
             </p>
           </div>
 
@@ -92,10 +91,8 @@ export function PhilosophyAndCta() {
               INTO REALITY
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-sm leading-relaxed text-[#a8a8a8] sm:text-base">
-              From early concept to final export,{" "}
-              <span className="text-white">{PROFILE.name}</span> works directly
-              with creators and brands to craft visuals that resonate without
-              unnecessary noise.
+              From script and AI generation to final cut, I work directly with
+              brands and creators to build videos that actually get watched.
             </p>
 
             <div className="mt-9">
@@ -104,8 +101,8 @@ export function PhilosophyAndCta() {
                 className="roll-btn border border-white bg-white px-8 py-4 text-xs font-semibold uppercase tracking-[0.16em] text-[#040404] transition-colors hover:border-[#f90313] hover:bg-[#f90313] hover:text-white"
               >
                 <span className="roll-text">
-                  <span>Get In Touch</span>
-                  <span>Get In Touch</span>
+                  <span>Hire Me</span>
+                  <span>Hire Me</span>
                 </span>
               </a>
             </div>

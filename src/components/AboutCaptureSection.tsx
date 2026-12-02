@@ -50,12 +50,12 @@ export function AboutCaptureSection({ onOpenLightbox }: AboutCaptureSectionProps
               </button>
 
               <span className="font-display text-5xl font-bold uppercase leading-[0.95] tracking-[-0.04em] text-white sm:text-7xl lg:text-[96px]">
-                OUR
+                MY
               </span>
             </div>
 
             <div className="font-display text-5xl font-bold uppercase leading-[0.95] tracking-[-0.04em] text-white sm:text-7xl lg:text-[96px]">
-              CAPTURE STORY
+              VISUAL CRAFT
             </div>
           </motion.div>
 
@@ -68,16 +68,14 @@ export function AboutCaptureSection({ onOpenLightbox }: AboutCaptureSectionProps
             </div>
             <div className="grid grid-cols-1 gap-6 text-base leading-relaxed text-[#a8a8a8] sm:text-lg md:grid-cols-2 lg:col-span-8">
               <p>
-                Built around the belief that strong visuals begin with strong
-                intent. Before a single cut is made, every project starts with
-                understanding the hook, the audience, and the rhythm that makes
-                viewers stop scrolling.
+                I work solo — from concept and AI generation to pacing, voice,
+                and final grade. Every project starts with a clear story and a
+                hook designed to stop the scroll immediately.
               </p>
               <p>
-                From viral 9:16 short-form reels and surreal AI narratives to
-                crisp 2K widescreen edits, I combine visual storytelling, pacing,
-                and sound design so every video resonates long after the final
-                frame.
+                Whether it&apos;s an AI short film, a product ad without a shoot
+                day, or a high-retention 9:16 reel, I combine cutting-edge AI
+                tools with cinema-grade editing so every frame feels real.
               </p>
             </div>
           </div>
@@ -114,9 +112,9 @@ export function AboutCaptureSection({ onOpenLightbox }: AboutCaptureSectionProps
                 Still moments, thoughtfully captured.
               </h3>
               <p className="mt-5 text-sm leading-relaxed text-[#a8a8a8] sm:text-base">
-                Every frame is crafted with quiet intention, sharp visual
-                contrast, and kinetic rhythm — creating edits that feel alive
-                rather than generic.
+                I craft every frame with deliberate lighting, sharp visual
+                contrast, and kinetic rhythm — building AI visuals that feel
+                cinematic and alive rather than generic.
               </p>
               <div className="mt-8">
                 <a

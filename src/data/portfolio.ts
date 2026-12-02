@@ -24,9 +24,9 @@ export interface VideoWork {
 export const PROFILE = {
   name: "Nahin",
   handle: "yournahin",
-  role: "Video Editor & Visual Storyteller",
+  role: "AI Video Creator & Filmmaker",
   tagline:
-    "Strong visuals begin with strong intent. Crafting high-retention short-form reels, AI visual narratives, and cinematic widescreen edits.",
+    "I create professional AI short films, brand ads, and high-retention reels — built solo from script to final cut.",
   socials: {
     x: {
       label: "X / Twitter",

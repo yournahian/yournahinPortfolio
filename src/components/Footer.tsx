@@ -12,7 +12,7 @@ export function Footer() {
               <span>{PROFILE.name}</span>
             </div>
             <p className="mt-2 max-w-sm text-xs leading-relaxed text-[#838383]">
-              Strong visuals begin with strong intent. Remote worldwide.
+              AI Video Creator &amp; Filmmaker. One person, script to final cut.
             </p>
           </div>
 
@@ -39,7 +39,7 @@ export function Footer() {
         {/* Bottom Copyright Row */}
         <div className="flex flex-col items-center justify-between gap-3 border-t border-[#2f2f2f] pt-6 text-xs text-[#838383] sm:flex-row">
           <p>©{new Date().getFullYear()} {PROFILE.name}, All Rights Reserved.</p>
-          <p className="uppercase tracking-[0.16em]">Cinematic Visual Portfolio</p>
+          <p className="uppercase tracking-[0.16em]">AI Filmmaker Portfolio</p>
         </div>
       </div>
     </footer>

@@ -1,19 +1,35 @@
 "use client";
 
 import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
-import { Plus, Minus, ChevronLeft, ChevronRight, Maximize2 } from "lucide-react";
-import { SCOPE_OF_WORK, VIDEO_WORKS, VideoWork } from "@/data/portfolio";
+import { motion } from "framer-motion";
+import { ChevronLeft, ChevronRight, Maximize2 } from "lucide-react";
+import { VIDEO_WORKS, VideoWork } from "@/data/portfolio";
 import { LoopingVideo } from "./LoopingVideo";
 
 interface ScopeAndStorySectionProps {
   onOpenLightbox: (work: VideoWork) => void;
 }
 
-export function ScopeAndStorySection({ onOpenLightbox }: ScopeAndStorySectionProps) {
-  const [openId, setOpenId] = useState<string>(SCOPE_OF_WORK[0].id);
+const HIRE_SERVICES = [
+  {
+    title: "AI Short Films",
+    description: "Story-led films made with AI, from script to final cut.",
+  },
+  {
+    title: "Brand & Product Ads",
+    description: "Launch films and product spots without a camera crew.",
+  },
+  {
+    title: "Reels / Shorts Editing",
+    description: "Vertical edits built to hold attention past the first second.",
+  },
+  {
+    title: "Voice & Sound Design",
+    description: "AI voice, music and sound that make it feel real.",
+  },
+];
 
-  // Featured horizontal + top vertical clips for the viewfinder slider
+export function ScopeAndStorySection({ onOpenLightbox }: ScopeAndStorySectionProps) {
   const slides = VIDEO_WORKS.slice(0, 5);
   const [slideIdx, setSlideIdx] = useState(0);
   const current = slides[slideIdx];
@@ -24,77 +40,45 @@ export function ScopeAndStorySection({ onOpenLightbox }: ScopeAndStorySectionPro
 
   return (
     <>
-      {/* Clipzo: THE SCOPE OF WORK Accordion */}
+      {/* Solo Creator Services: What you can hire me for. */}
       <section
         id="scope"
-        className="scroll-mt-20 border-t border-[#2f2f2f] bg-[#0e0e0e] py-24 sm:py-32"
+        className="scroll-mt-20 border-t border-[#2f2f2f] bg-[#111113] py-24 sm:py-32"
       >
-        <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-            {/* Left Heading */}
-            <div className="lg:col-span-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#838383]">
-                [ Capabilities ]
-              </p>
-              <h2 className="mt-3 font-display text-4xl font-bold uppercase leading-[0.94] tracking-[-0.04em] text-white sm:text-6xl">
-                THE SCOPE
-                <br />
-                OF WORK
-              </h2>
-              <p className="mt-5 max-w-md text-sm leading-relaxed text-[#a8a8a8] sm:text-base">
-                Every edit is built through clarity, timing, and cinematic
-                intention — bringing strategy and craft together at every stage
-                of post-production.
-              </p>
-            </div>
+        <div className="mx-auto max-w-4xl px-5 sm:px-8">
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.5 }}
+            className="text-center"
+          >
+            <h2 className="font-display text-4xl font-bold tracking-[-0.03em] text-white sm:text-6xl">
+              What you can hire me for.
+            </h2>
+            <p className="mt-4 text-base text-[#d4d4d8] sm:text-lg">
+              One person. Script to final cut.
+            </p>
+          </motion.div>
 
-            {/* Right Accordion List */}
-            <div className="border-t border-[#2f2f2f] lg:col-span-7">
-              {SCOPE_OF_WORK.map((item, idx) => {
-                const isOpen = openId === item.id;
-                return (
-                  <div key={item.id} className="border-b border-[#2f2f2f]">
-                    <button
-                      type="button"
-                      onClick={() => setOpenId(isOpen ? "" : item.id)}
-                      className="flex w-full items-center justify-between gap-4 py-6 text-left transition-colors hover:text-[#f90313]"
-                    >
-                      <div className="flex items-baseline gap-4">
-                        <span className="text-xs font-medium text-[#838383]">
-                          0{idx + 1}
-                        </span>
-                        <span className="font-display text-xl font-semibold tracking-tight text-white sm:text-2xl">
-                          {item.title}
-                        </span>
-                      </div>
-                      <span className="flex h-8 w-8 shrink-0 items-center justify-center border border-[#2f2f2f] text-white">
-                        {isOpen ? (
-                          <Minus className="h-3.5 w-3.5" />
-                        ) : (
-                          <Plus className="h-3.5 w-3.5" />
-                        )}
-                      </span>
-                    </button>
-
-                    <AnimatePresence initial={false}>
-                      {isOpen && (
-                        <motion.div
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: "auto", opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.28 }}
-                          className="overflow-hidden"
-                        >
-                          <p className="pb-6 pl-8 text-sm leading-relaxed text-[#a8a8a8] sm:text-base">
-                            {item.description}
-                          </p>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-                  </div>
-                );
-              })}
-            </div>
+          <div className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {HIRE_SERVICES.map((service, idx) => (
+              <motion.div
+                key={service.title}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-60px" }}
+                transition={{ duration: 0.45, delay: idx * 0.06 }}
+                className="rounded-2xl border border-white/[0.06] bg-[#040404] p-7 transition-colors duration-300 hover:border-white/20 sm:p-8"
+              >
+                <h3 className="font-display text-lg font-semibold text-white sm:text-xl">
+                  {service.title}
+                </h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-[#a1a1aa]">
+                  {service.description}
+                </p>
+              </motion.div>
+            ))}
           </div>
         </div>
       </section>
@@ -112,7 +96,7 @@ export function ScopeAndStorySection({ onOpenLightbox }: ScopeAndStorySectionPro
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#040404] via-[#040404]/45 to-[#040404]/60" />
 
-              {/* 4 Corner Viewfinder Brackets (Exact Clipzo signature) */}
+              {/* 4 Corner Viewfinder Brackets */}
               <div className="pointer-events-none absolute inset-4 sm:inset-8">
                 <span className="absolute top-0 left-0 h-6 w-6 border-t-2 border-l-2 border-white/60" />
                 <span className="absolute top-0 right-0 h-6 w-6 border-t-2 border-r-2 border-white/60" />
@@ -124,7 +108,7 @@ export function ScopeAndStorySection({ onOpenLightbox }: ScopeAndStorySectionPro
               <div className="absolute top-7 left-7 right-7 flex items-center justify-between sm:top-12 sm:left-12 sm:right-12">
                 <div className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-white">
                   <span className="animate-rec-blink h-2 w-2 rounded-full bg-[#f90313]" />
-                  <span>CAPTURE YOUR STORY</span>
+                  <span>SELECTED REEL</span>
                 </div>
                 <div className="flex items-center gap-3 text-xs uppercase tracking-[0.16em] text-[#d9d9d9]">
                   <span>{current.duration}</span>

@@ -110,10 +110,10 @@ export function HeroShowreel({ onOpenLightbox }: HeroShowreelProps) {
             className="hidden lg:col-span-2 lg:block"
           >
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-white">
-              Visual Production
+              AI Video Creator
             </p>
             <p className="mt-1 text-xs text-[#a8a8a8]">
-              Short-form &amp; Widescreen
+              Script to Final Cut
             </p>
           </motion.div>
 
@@ -127,7 +127,7 @@ export function HeroShowreel({ onOpenLightbox }: HeroShowreelProps) {
             >
               CINEMATIC
               <br />
-              PRODUCTION
+              AI FILMS
             </motion.h1>
 
             <motion.p
@@ -179,7 +179,7 @@ export function HeroShowreel({ onOpenLightbox }: HeroShowreelProps) {
             className="hidden text-right lg:col-span-2 lg:block"
           >
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-white">
-              {PROFILE.name} Studio
+              Solo Filmmaker
             </p>
             <p className="mt-1 text-xs text-[#a8a8a8]">Available Worldwide</p>
           </motion.div>

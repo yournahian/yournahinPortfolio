@@ -64,8 +64,8 @@ export function Navbar() {
             className="roll-btn hidden border border-white/25 bg-white px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.1em] text-[#040404] transition-colors hover:border-[#f90313] hover:bg-[#f90313] hover:text-white sm:inline-flex"
           >
             <span className="roll-text">
-              <span>Contact Us</span>
-              <span>Contact Us</span>
+              <span>Hire Me</span>
+              <span>Hire Me</span>
             </span>
           </a>
 
@@ -105,7 +105,7 @@ export function Navbar() {
                 onClick={() => setOpen(false)}
                 className="mt-4 bg-[#f90313] py-3.5 text-center text-xs font-semibold uppercase tracking-[0.14em] text-white"
               >
-                Get In Touch
+                Hire Me
               </a>
             </div>
           </motion.div>
