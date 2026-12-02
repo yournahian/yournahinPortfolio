@@ -35,8 +35,8 @@ export const PROFILE = {
     },
     telegram: {
       label: "Telegram",
-      handle: "@yournahin",
-      url: "https://t.me/yournahin",
+      handle: "@oxnahin",
+      url: "https://t.me/oxnahin",
     },
     discord: {
       label: "Discord",
